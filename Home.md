@@ -7,7 +7,7 @@ Ce projet est réalisé en groupe dans le cadre d'un module universitaire de sys
 <img width="450" alt="Photo du prototype complet" src="https://github.com/user-attachments/assets/bbc4a061-d89b-483d-aa42-a2637a5b6cfa" />
 
 
-## 2. Aperçu du projet (Project Overview)
+## 2. Aperçu du projet 
 
 Le système repose sur trois éléments qui communiquent par MQTT, via un broker public :
 
@@ -71,7 +71,7 @@ La UNO R4 WiFi ne fonctionne qu'en **WiFi 2,4 GHz**, avec un mot de passe simple
 
 ---
 
-## 4. Composants nécessaires (Parts Required)
+## 4. Composants nécessaires 
 
 ### Cartes et modules
 
@@ -124,29 +124,16 @@ Deux potentiomètres donnent une valeur analogique par axe. Sur ce modèle, l'ax
 ### 5.5 Module haut-parleur GT520
 
 Haut-parleur avec amplificateur et potentiomètre de volume. Il joue une note quand on lui envoie une fréquence avec `tone()`.
+<img width="2000" height="1600" alt="b" src="https://github.com/user-attachments/assets/e01deb87-2b7a-4f56-aa76-dee4a8860e35" />
 
-![Gros plan sur les modules](images/04-modules.jpg)
 
-> 📷 **Image à insérer : `images/04-modules.jpg`** _(optionnelle)_
->
-> **Attendu :** un montage de 4 photos rapprochées (capteur, lecteur RFID, OLED, joystick) où l'on **lit les noms des broches** sérigraphiés sur chaque module. Utile pour le câblage.
-
----
 
 ## 6. Schémas électriques
 
 ### 6.1 Arduino 1 — schéma simplifié
+<img width="1362" height="1478" alt="arduino 1" src="https://github.com/user-attachments/assets/f4ae77c5-d342-494a-aaf3-f348b073660d" />
 
 ![Schéma électrique Arduino 1](images/05-schema-arduino1.png)
-
-> 📷 **Image à insérer : `images/05-schema-arduino1.png`**
->
-> **Attendu :** un schéma de câblage **vue breadboard**, dans le style de celui du tutoriel Random Nerd (fils de couleur, composants dessinés), réalisé avec **Wokwi** (https://wokwi.com/) ou **Cirkit Designer** (https://app.cirkitdesigner.com/project).
-> - Il doit montrer : l'Arduino, la breadboard, la LED + 470 Ω sur D9, le bouton + 10 kΩ sur D2, le piézo sur D3, le capteur cardiaque et l'OLED sur SDA/SCL, le joystick sur A0/A1, le lecteur RFID sur D7, D10–D13 et 3,3 V.
-> - **Code couleur des fils :** rouge = 5 V, orange = 3,3 V, noir = GND, une couleur différente par signal.
-> - **Si un composant manque dans l'outil** (la UNO R4 WiFi, le capteur Grove ou le GT520 peuvent être absents de la bibliothèque) : utilisez la pièce la plus proche (Arduino Uno, module I²C générique à 4 broches, buzzer) et **renommez-la** dans le schéma. Gardez les numéros de broches exacts.
-> - Export en PNG haute résolution, fond blanc.
-
 **Brochage de l'Arduino 1**
 
 | Arduino | Composant | Broche du composant |
@@ -168,12 +155,12 @@ Haut-parleur avec amplificateur et potentiomètre de volume. Il joue une note qu
 | SCL / A5 | Capteur cardiaque + OLED | SCL (fil jaune) |
 
 ### 6.2 Arduino 2 — schéma simplifié
+<img width="1352" height="828" alt="arduino 2" src="https://github.com/user-attachments/assets/15acbabf-1e34-42ea-af8c-a5791dbeb5d7" />
+<img width="782" height="610" alt="flow" src="https://github.com/user-attachments/assets/d608dce3-954d-4b88-9f23-824cebaabc82" />
 
 ![Schéma électrique Arduino 2](images/06-schema-arduino2.png)
 
-> 📷 **Image à insérer : `images/06-schema-arduino2.png`**
->
-> **Attendu :** même style que le schéma précédent, avec seulement 3 fils : D3 → S, 5V → + (broche du milieu), GND → −.
+
 
 | Arduino 2 | Module GT520 |
 |---|---|
@@ -190,13 +177,10 @@ Haut-parleur avec amplificateur et potentiomètre de volume. Il joue une note qu
 
 ### 6.4 Montage réel
 
-![Photo du montage réel](images/07-montage-reel.jpg)
-
-> 📷 **Image à insérer : `images/07-montage-reel.jpg`**
->
-> **Attendu :** l'équivalent de « Here's how your circuit should look » du tutoriel. Une photo **de dessus** du montage réel de l'Arduino 1, assez nette pour suivre chaque fil de la carte jusqu'à la breadboard. Si possible, prenez la même orientation que le schéma de la §6.1 pour faciliter la comparaison.
-
----
+<p align="center">
+  <img width="300" alt="Photo 1 du montage" src="https://github.com/user-attachments/assets/55e0e22e-3dbb-4afd-903d-118ab655316a" />
+  <img width="400" alt="Photo 2 du montage" src="https://github.com/user-attachments/assets/b7af4b29-6be2-4c48-b86f-2481ad153e39" />
+</p>
 
 ## 7. Préparer l'IDE Arduino
 
