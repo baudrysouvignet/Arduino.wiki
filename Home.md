@@ -15,14 +15,10 @@ Le système repose sur trois éléments qui communiquent par MQTT, via un broker
 - **Node-RED** : affiche les données sur un dashboard et décide de déclencher l'alarme.
 - **Arduino 2 (alarme)** : fait sonner une sirène quand Node-RED le demande.
 
-![Schéma général du projet](images/02-schema-general.png)
 
-> 📷 **Image à insérer : `images/02-schema-general.png`**
->
-> **Attendu :** un diagramme d'architecture dans l'esprit de la figure « Project Overview » du tutoriel Random Nerd.
-> - Trois blocs : **Arduino 1** (à gauche, avec les icônes des capteurs), **Broker MQTT `broker.emqx.io`** (au centre), **Node-RED** et **Arduino 2** (à droite).
-> - Une flèche par topic, avec son nom et son sens : `dataCastres/bpm`, `dataCastres/bouton`, `dataCastres/rfid` vers Node-RED ; `dataCastres/led` vers l'Arduino 1 ; `dataCastres/alarme_cmd` vers l'Arduino 2.
-> - **Outils :** draw.io (app.diagrams.net), Canva, Figma ou PowerPoint. Exportez en PNG, largeur 1200 px minimum.
+<img width="450"  alt="b" src="https://github.com/user-attachments/assets/06d88a4a-c50f-4db9-a6ee-9b2c0779898c" />
+
+
 
 ### Topics MQTT
 
