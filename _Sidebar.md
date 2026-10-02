@@ -1,6 +1,6 @@
 **Navigation**
 
-- [[dataCastres|Home]]
+- [[Home|Home]]
   - [Introduction](Home#1-introduction)
   - [Aperçu du projet](Home#2-aperçu-du-projet-project-overview)
   - [Prérequis](Home#3-prérequis)
