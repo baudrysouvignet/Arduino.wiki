@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-Ce projet mesure le rythme cardiaque d'un utilisateur pendant une activité sportive et alerte à distance si son cœur s'emballe. L'utilisateur scanne son badge pour démarrer une session, pose son doigt dans une pince, puis suit son BPM, sa distance et sa vitesse sur un petit écran. Les mesures partent en temps réel vers un tableau de bord Node-RED. Si le BPM dépasse un seuil réglable, une sirène se déclenche sur un second Arduino.
+Ce projet mesure le rythme cardiaque d'un utilisateur pendant une activité sportive et alerte à distance si son cœur s'emballe. L'utilisateur scanne son badge pour démarrer une session, pose son doigt sur un capteur, puis suit son BPM, sa distance et sa vitesse sur un petit écran. Les mesures partent en temps réel vers un tableau de bord Node-RED. Si le BPM dépasse un seuil réglable, une sirène se déclenche sur un second Arduino.
 
 ![Photo du prototype complet](images/01-photo-prototype.jpg)
 
