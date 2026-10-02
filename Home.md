@@ -1,8 +1,5 @@
-# dataCastres — Suivi cardiaque connecté avec Arduino UNO R4 WiFi, MQTT et Node-RED
+# Suivi cardiaque connecté avec Arduino UNO R4 WiFi, MQTT et Node-RED
 
-> **Auteurs :** _[Prénom NOM]_, _[Prénom NOM]_ — ISIS, cours INNOSanté — _[date]_
->
-> **Code source :** dépôt [baudrysouvignet/Arduino](https://github.com/baudrysouvignet/Arduino) — `arduino1_capteurs/arduino1_capteurs.ino`, `arduino2_alarme/arduino2_alarme.ino`, `node-red/flow.json`
 
 ---
 
