@@ -156,7 +156,7 @@ Haut-parleur avec amplificateur et potentiomètre de volume. Il joue une note qu
 
 ### 6.2 Arduino 2 — schéma simplifié
 <img width="1352" height="828" alt="arduino 2" src="https://github.com/user-attachments/assets/15acbabf-1e34-42ea-af8c-a5791dbeb5d7" />
-<img width="782" height="610" alt="flow" src="https://github.com/user-attachments/assets/d608dce3-954d-4b88-9f23-824cebaabc82" />
+
 
 ![Schéma électrique Arduino 2](images/06-schema-arduino2.png)
 
@@ -366,14 +366,9 @@ Si des nœuds apparaissent comme « inconnus » après l'import, le module Node-
 ### 9.2 Vue d'ensemble du flow
 
 ![Capture du flow Node-RED](images/08-flow-nodered.png)
+<img width="782" height="610" alt="flow" src="https://github.com/user-attachments/assets/dd32b9df-5d93-4fad-8e15-eaf2477ed9b2" />
 
-> 📷 **Image à insérer : `images/08-flow-nodered.png`**
->
-> **Attendu :** une **capture d'écran de l'éditeur Node-RED** montrant le flow entier, lisible sans zoom.
-> - On doit voir : les nœuds `mqtt in` (bpm, bouton, rfid), les nœuds du dashboard (graphique, jauge, indicateur, switch, slider), le nœud `function` de la logique d'alarme, et les nœuds `mqtt out` (led, alarme_cmd).
-> - Avant la capture, renommez chaque nœud avec un nom explicite (« Réception BPM », « Logique alarme »…) : par défaut, Node-RED n'affiche que le topic ou le type.
-> - Le petit indicateur vert « connected » doit être visible sous les nœuds MQTT.
-> - Si le flow est grand, faites une capture globale, puis une capture zoomée sur la logique d'alarme.
+
 
 | Nœud | Topic | Rôle |
 |---|---|---|
@@ -417,56 +412,15 @@ Remplacez ce code par celui de votre propre flow s'il diffère, et gardez cette 
 ### 9.4 Le dashboard
 
 Le dashboard est accessible à l'adresse `http://<adresse-de-la-machine-Node-RED>:1880/ui`.
+<img width="1887" height="856" alt="unknown" src="https://github.com/user-attachments/assets/7eddc398-08aa-4176-94cc-04f560ee8aa6" />
 
-![Dashboard Node-RED](images/09-dashboard.png)
 
-> 📷 **Image à insérer : `images/09-dashboard.png`**
->
-> **Attendu :** une capture du **dashboard en fonctionnement, pendant une vraie session** :
-> - le graphique avec une courbe de BPM sur au moins une minute ;
-> - la jauge sur une valeur réelle ;
-> - l'indicateur de session au vert ;
-> - le slider de seuil et le switch de LED.
->
-> Idéalement, ajoutez une seconde capture `images/10-dashboard-alarme.png` prise **pendant une alarme** (seuil réglé sous le BPM actuel), pour montrer l'état déclenché.
 
----
 
-## 10. Démonstration
 
-![Démonstration vidéo](images/11-demo.gif)
 
-> 🎥 **Média à insérer : `images/11-demo.gif`, ou un lien vers une vidéo (YouTube non répertoriée, Google Drive…)**
->
-> **Attendu :** une vidéo de 30 à 60 secondes qui montre une session complète :
-> 1. scan du badge (bip, écran `START`) ;
-> 2. doigt dans la pince, BPM qui s'affiche et LED qui clignote ;
-> 3. défilement des trois écrans au joystick ;
-> 4. le dashboard qui reçoit les valeurs ;
-> 5. le seuil abaissé sur le dashboard et la sirène qui se déclenche ;
-> 6. second scan : `STOP`, la sirène se tait.
->
-> Filmez l'écran du dashboard et le montage en même temps (écran d'ordinateur à côté du montage), ou faites un montage vidéo en écran partagé.
 
-### Ce qu'affiche le moniteur série
-
-![Moniteur série](images/12-moniteur-serie.png)
-
-> 📷 **Image à insérer : `images/12-moniteur-serie.png`**
->
-> **Attendu :** une capture du moniteur série de l'Arduino 1 (115200 bauds) montrant dans l'ordre : `WiFi OK, IP : …`, `MQTT OK`, `Lecteur RFID OK`, `Carte UID : …`, `PARTIE DEMARREE`, puis plusieurs lignes `BPM : …`. **Masquez le nom du réseau** s'il apparaît.
-
-### Vérifier les messages avec MQTTX
-
-![Messages dans MQTTX](images/13-mqttx.png)
-
-> 📷 **Image à insérer : `images/13-mqttx.png`** _(optionnelle)_
->
-> **Attendu :** une capture de MQTTX abonné à `dataCastres/#`, où l'on voit passer les messages `rfid`, `bouton` et `bpm`. Elle prouve que les données transitent bien par le broker, indépendamment de Node-RED.
-
----
-
-## 11. Problèmes rencontrés et solutions
+## 10. Problèmes rencontrés et solutions
 
 | Symptôme | Cause | Solution |
 |---|---|---|
@@ -483,7 +437,7 @@ Le dashboard est accessible à l'adresse `http://<adresse-de-la-machine-Node-RED
 
 ---
 
-## 12. Conclusion
+## 11. Conclusion
 
 Nous avons réalisé un système de suivi cardiaque connecté complet. Il identifie l'utilisateur par badge, mesure son rythme cardiaque, l'affiche localement et à distance, et déclenche une alarme sur une carte séparée quand un seuil est franchi. La décision d'alarme est centralisée dans Node-RED : on règle le seuil depuis le dashboard sans reprogrammer les cartes.
 
@@ -504,35 +458,12 @@ Nous avons réalisé un système de suivi cardiaque connecté complet. Il identi
 
 ---
 
-## 13. Fichiers joints
+## 12. Fichiers joints
 
 | Fichier | Contenu |
 |---|---|
-| `arduino1_capteurs/arduino1_capteurs.ino` | Code de l'Arduino 1 (capteurs, écran, RFID, MQTT) |
-| `arduino2_alarme/arduino2_alarme.ino` | Code de l'Arduino 2 (sirène) |
-| `node-red/flow.json` | Export du flow Node-RED (menu → Export → Clipboard → copier dans un fichier) |
-| `images/` | Toutes les images de ce document |
+| `code _arduino1.ino` | Code de l'Arduino 1 (capteurs, écran, RFID, MQTT) |
+| `code_arduino2.ino` | Code de l'Arduino 2 (sirène) |
+| `flow.json` | Export du flow Node-RED (menu → Export → Clipboard → copier dans un fichier) |
 
-Avant de partager le code, **remplacez vos identifiants WiFi** par `NOM_DU_RESEAU` et `MOT_DE_PASSE`.
 
----
-
-## Récapitulatif des images à produire
-
-| # | Fichier | Section | Contenu | Outil | Obligatoire |
-|---|---|---|---|---|---|
-| 1 | `01-photo-prototype.jpg` | 1 | Photo explicite du prototype en fonctionnement | Téléphone | ✅ |
-| 2 | `02-schema-general.png` | 2 | Diagramme d'architecture avec les topics MQTT | draw.io, Canva | ✅ |
-| 3 | `03-composants.jpg` | 4 | Tous les composants étiquetés, avant montage | Téléphone | ✅ |
-| 4 | `04-modules.jpg` | 5 | Gros plans des modules et de leurs broches | Téléphone | ➖ |
-| 5 | `05-schema-arduino1.png` | 6.1 | Schéma de câblage de l'Arduino 1 | Wokwi, Cirkit Designer | ✅ |
-| 6 | `06-schema-arduino2.png` | 6.2 | Schéma de câblage de l'Arduino 2 | Wokwi, Cirkit Designer | ✅ |
-| 7 | `07-montage-reel.jpg` | 6.4 | Photo de dessus du montage réel | Téléphone | ✅ |
-| 8 | `08-flow-nodered.png` | 9.2 | Capture du flow Node-RED, nœuds renommés | Capture d'écran | ✅ |
-| 9 | `09-dashboard.png` | 9.4 | Dashboard pendant une session | Capture d'écran | ✅ |
-| 10 | `10-dashboard-alarme.png` | 9.4 | Dashboard pendant une alarme | Capture d'écran | ➖ |
-| 11 | `11-demo.gif` ou lien vidéo | 10 | Session complète filmée | Téléphone + montage | ✅ |
-| 12 | `12-moniteur-serie.png` | 10 | Sortie du moniteur série | Capture d'écran | ✅ |
-| 13 | `13-mqttx.png` | 10 | Messages dans MQTTX | Capture d'écran | ➖ |
-
-✅ obligatoire selon les consignes · ➖ recommandée
