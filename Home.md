@@ -1,16 +1,5 @@
 # Suivi cardiaque connecté avec Arduino UNO R4 WiFi, MQTT et Node-RED
 
-
----
-
-## Comment utiliser ce modèle
-
-Chaque emplacement d'image est signalé par un bloc **📷 Image à insérer**. Il indique le nom de fichier à utiliser, ce que l'image doit montrer et comment la réaliser. Rangez toutes les images dans un dossier `images/` placé à côté de ce fichier : les liens `![...](images/...)` s'afficheront alors automatiquement. Supprimez les blocs 📷 une fois les images ajoutées, ainsi que cette section.
-
-Le récapitulatif de toutes les images à produire se trouve à la fin du document.
-
----
-
 ## 1. Introduction
 
 Ce projet mesure le rythme cardiaque d'un utilisateur pendant une activité sportive et alerte à distance si son cœur s'emballe. L'utilisateur scanne son badge pour démarrer une session, pose son doigt dans une pince, puis suit son BPM, sa distance et sa vitesse sur un petit écran. Les mesures partent en temps réel vers un tableau de bord Node-RED. Si le BPM dépasse un seuil réglable, une sirène se déclenche sur un second Arduino.
