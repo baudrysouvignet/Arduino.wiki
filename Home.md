@@ -97,12 +97,9 @@ La UNO R4 WiFi ne fonctionne qu'en **WiFi 2,4 GHz**, avec un mot de passe simple
 | 3 | Câbles Grove → jumpers mâles | Raccorder les modules Grove sans shield |
 | — | Fils Dupont mâle-mâle | Liaisons |
 | 1 | _(recommandé)_ Convertisseur de niveau 4 canaux 5 V ↔ 3,3 V | Protéger le lecteur RFID (voir §6.3) |
+<img width="500"  alt="materiel" src="https://github.com/user-attachments/assets/a3f45aea-f006-4a76-94a5-146ed1de757d" />
 
-![Composants utilisés](images/03-composants.jpg)
 
-> 📷 **Image à insérer : `images/03-composants.jpg`**
->
-> **Attendu :** une photo « à plat » de **tous les composants avant montage**, alignés sur une table, chacun étiqueté (étiquettes papier ou texte ajouté sur la photo). Elle sert à vérifier qu'on a tout le matériel avant de commencer.
 
 ---
 
