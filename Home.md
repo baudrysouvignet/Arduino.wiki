@@ -2,19 +2,10 @@
 
 ## 1. Introduction
 
-Ce projet mesure le rythme cardiaque d'un utilisateur pendant une activité sportive et alerte à distance si son cœur s'emballe. L'utilisateur scanne son badge pour démarrer une session, pose son doigt sur un capteur, puis suit son BPM, sa distance et sa vitesse sur un petit écran. Les mesures partent en temps réel vers un tableau de bord Node-RED. Si le BPM dépasse un seuil réglable, une sirène se déclenche sur un second Arduino.
+Ce projet est réalisé en groupe dans le cadre d'un module universitaire de systèmes embarqués. Il consiste à mesurer le rythme cardiaque d'un utilisateur pendant une activité sportive et alerte à distance si son cœur s'emballe. L'utilisateur scanne son badge pour démarrer une session, pose son doigt sur un capteur, puis suit son BPM, sa distance et sa vitesse sur un petit écran. Les mesures partent en temps réel vers un tableau de bord Node-RED. Si le BPM dépasse un seuil réglable, une sirène se déclenche sur un second Arduino.
 
-![Photo du prototype complet](images/01-photo-prototype.jpg)
+<img width="450" alt="Photo du prototype complet" src="https://github.com/user-attachments/assets/bbc4a061-d89b-483d-aa42-a2637a5b6cfa" />
 
-> 📷 **Image à insérer : `images/01-photo-prototype.jpg`**
->
-> **Attendu :** une photo nette, prise de dessus ou de trois quarts, qui permet de comprendre le projet en un coup d'œil.
-> - Les deux Arduino visibles, la breadboard câblée, l'écran OLED **allumé sur l'écran BPM** (une valeur réelle affichée), la pince sur un doigt, le badge RFID posé à côté.
-> - Si possible, un ordinateur ou un téléphone en arrière-plan qui affiche le dashboard Node-RED.
-> - Fond neutre et uni, bonne lumière, sans fils qui débordent hors du cadre.
-> - Optionnel : flèches et étiquettes ajoutées par-dessus (« Capteur cardiaque », « Lecteur RFID », « Sirène »…).
-
----
 
 ## 2. Aperçu du projet (Project Overview)
 
