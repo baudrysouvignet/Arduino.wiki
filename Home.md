@@ -462,6 +462,6 @@ Nous avons réalisé un système de suivi cardiaque connecté complet. Il identi
 |---|---|
 | `code _arduino1.ino` | Code de l'Arduino 1 (capteurs, écran, RFID, MQTT) |
 | `code_arduino2.ino` | Code de l'Arduino 2 (sirène) |
-| `flow.json` | Export du flow Node-RED (menu → Export → Clipboard → copier dans un fichier) |
+| `flow.json` |  |
 
 
