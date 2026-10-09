@@ -58,8 +58,6 @@ Le système repose sur trois éléments qui communiquent par MQTT, via un broker
 
 Le projet utilise le **broker public `broker.emqx.io`** : il n'y a rien à installer. Les Arduino s'y connectent sur le port 1883, MQTTX sur le port 8083 (WebSocket).
 
-Pour héberger votre propre broker, ce qui est recommandé dès qu'il y a de vraies données : Mosquitto, https://mosquitto.org/download/
-
 ### Notions utiles
 
 - Comprendre MQTT : https://randomnerdtutorials.com/what-is-mqtt-and-how-it-works/
@@ -67,7 +65,7 @@ Pour héberger votre propre broker, ce qui est recommandé dès qu'il y a de vra
 
 ### Réseau
 
-La UNO R4 WiFi ne fonctionne qu'en **WiFi 2,4 GHz**, avec un mot de passe simple de type WPA2. Elle ne gère ni eduroam, ni les réseaux d'établissement avec page de connexion. Nous avons utilisé le **partage de connexion d'un iPhone**, avec l'option **« Maximiser la compatibilité »** activée.
+La UNO R4 WiFi ne fonctionne qu'en **WiFi 2,4 GHz**. Elle ne gère ni eduroam, ni les réseaux d'établissement avec page de connexion. Nous avons utilisé le **partage de connexion d'un iPhone**, avec l'option **« Maximiser la compatibilité »** activée.
 
 ---
 
