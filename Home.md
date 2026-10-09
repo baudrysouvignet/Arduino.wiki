@@ -122,7 +122,7 @@ Deux potentiomètres donnent une valeur analogique par axe. Sur ce modèle, l'ax
 ### 5.5 Module haut-parleur GT520
 
 Haut-parleur avec amplificateur et potentiomètre de volume. Il joue une note quand on lui envoie une fréquence avec `tone()`.
-<img width="2000" height="1600" alt="b" src="https://github.com/user-attachments/assets/e01deb87-2b7a-4f56-aa76-dee4a8860e35" />
+<img width="450" alt="b" src="https://github.com/user-attachments/assets/e01deb87-2b7a-4f56-aa76-dee4a8860e35" />
 
 
 
